@@ -9,5 +9,5 @@ gem 'jekyll-sitemap', '~> 1.4'
 gem 'webrick', '~> 1.9'
 
 group :test do
-  gem 'nokogiri', '~> 1.18'
+  gem 'nokogiri', '~> 1.19'
 end
